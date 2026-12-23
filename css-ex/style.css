@@ -1,0 +1,48 @@
+.odd-nb {
+    background-color: pink;
+    font-family: verdana, "DejaVu Sans", sans-serif ;
+}
+
+#second {
+    color: blue;
+    font-size: 36px;
+}
+
+#third, #fourth {
+    font-size: 24px;
+}
+
+#fourth {
+    background-color: lightgreen;
+    font-weight: bold;
+}
+
+.first-el, .second-el {
+    font-size: 28px;
+    font-family: Helvetica, "Times New Roman", sans-serif;
+}
+
+.first-el {
+    background-color: black;
+    color: white;
+}
+
+.second-el {
+    background-color: yellow;
+}
+
+.avatar.proportioned {
+    width: 300px;
+    height: auto;
+}
+.avatar.distorted {
+    width: 200px;
+    height: 400px;
+}
+
+.container .text {
+    background-color: yellow;
+    color: red;
+    text-align: center;
+    font-size: 20px;
+}
