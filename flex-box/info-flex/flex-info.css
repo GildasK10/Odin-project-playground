@@ -7,9 +7,30 @@ img {
   height: 100px;
 }
 
+.top {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 32px;
+}
+
 .title {
   font-size: 36px;
   font-weight: 900;
+}
+
+.info-img {
+    display: flex;
+    justify-content: center;
+    gap: 52px;
+
+}
+
+.info-card {
+    display: flex;
+    justify-content: center;
+    flex-flow: wrap;
+    max-width: 200px;
+    text-align: center;
 }
 
 /* do not edit this footer */
