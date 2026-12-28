@@ -30,12 +30,21 @@ input {
     justify-content: center;
     align-items: center;
     flex-flow: column;
+    border: solid;
 }
 
 .header {
     display: flex;
     justify-content: space-between;
-    align-items: center;
+    align-items: start;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    padding: 20px;
+    background-color: rgb(229, 229, 229);
 }
 
 ul {
@@ -44,4 +53,9 @@ ul {
     padding: 0;
     gap: 8px;
     list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: dimgray;
 }
