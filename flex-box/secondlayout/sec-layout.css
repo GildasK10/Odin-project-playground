@@ -34,15 +34,18 @@ a {
 }
 
 .navig {
+    width: 300px;
     display: flex;
     flex-direction: column;
     border: solid;
+    flex: 1;
 }
 
 .sidebar {
   width: 300px;
   background: royalblue;
   box-sizing: border-box;
+  flex: 1;
 }
 
 .card {
@@ -53,9 +56,16 @@ a {
   width: 200px;
 }
 
-.main {
+.info-card {
     display: flex;
     flex-flow: column wrap;
+    flex: 4;
+    
+}
+
+.main {
+    display: flex;
+    flex-flow: wrap;
     border: solid;
     gap: 20px;
 }
