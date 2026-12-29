@@ -34,7 +34,7 @@ a {
 }
 
 .navig {
-    width: 250px;
+    width: 300px;
     display: flex;
     flex-direction: column;
     border: solid;
@@ -42,7 +42,7 @@ a {
 }
 
 .sidebar {
-  width: 300px;
+  width: 250px;
   background: royalblue;
   box-sizing: border-box;
   display: flex;
