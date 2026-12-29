@@ -16,3 +16,9 @@
   width: 80px;
   height: 80px;
 }
+
+a {
+  text-decoration: none;
+  color: slateblue;
+  margin: 8px;
+}
