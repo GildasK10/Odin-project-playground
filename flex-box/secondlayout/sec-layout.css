@@ -38,6 +38,7 @@ a {
     display: flex;
     flex-direction: column;
     border: solid;
+    
     flex: 1;
 }
 
@@ -52,15 +53,18 @@ a {
   border: 1px solid #eee;
   box-shadow: 2px 4px 16px rgba(0,0,0,.06);
   border-radius: 4px;
-  height: 200px;
-  width: 200px;
+  height: 300px;
+  width: 300px;
+  padding: 20px;
 }
 
 .info-card {
     display: flex;
-    flex-flow: column wrap;
+    flex-flow: wrap;
     flex: 4;
-    
+    gap: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
 }
 
 .main {
