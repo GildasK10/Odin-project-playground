@@ -28,8 +28,7 @@ body {
 }
 
 .main {
-    display: flex;
-    flex-flow: column wrap;
+    height: 100%;
 }
 
 .card {
@@ -43,9 +42,7 @@ body {
 }
 
 .container {
-    display: flex;
-    flex-flow: row;
-    gap: 20px;
+    
 }
 
 .page {
