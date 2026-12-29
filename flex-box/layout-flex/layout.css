@@ -36,8 +36,7 @@ input {
     justify-content: center;
     align-items: center;
     flex-flow: column;
-    border: solid;
-    flex: 20;
+    flex: 25;
 }
 
 .header {
