@@ -16,6 +16,16 @@ body {
   height: 72px;
   background: #eee;
   color: darkmagenta;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.base {
+    display: flex;
+    flex-flow: column;
+    justify-content: end;
+    border: solid;
 }
 
 .sidebar {
@@ -33,4 +43,5 @@ body {
     display: flex;
     flex-flow: column;
     height: 100vh;
+    border: solid;
 }
