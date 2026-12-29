@@ -38,7 +38,6 @@ a {
     display: flex;
     flex-direction: column;
     border: solid;
-    
     flex: 1;
 }
 
@@ -46,7 +45,9 @@ a {
   width: 300px;
   background: royalblue;
   box-sizing: border-box;
+  display: flex;
   flex: 1;
+  border: solid;
 }
 
 .card {
