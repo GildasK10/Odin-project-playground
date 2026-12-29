@@ -27,6 +27,11 @@ body {
   box-sizing: border-box;
 }
 
+.main {
+    display: flex;
+    flex-flow: column wrap;
+}
+
 .card {
   border: 1px solid #eee;
   box-shadow: 2px 4px 16px rgba(0,0,0,.06);
@@ -35,8 +40,6 @@ body {
   width: 300px;
   margin-top: 20px;
   margin-bottom: 20px;
-  display: flex;
-  flex-flow: row wrap;
 }
 
 .container {
