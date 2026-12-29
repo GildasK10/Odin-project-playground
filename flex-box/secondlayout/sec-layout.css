@@ -63,8 +63,7 @@ a {
     flex-flow: wrap;
     flex: 4;
     gap: 20px;
-    margin-top: 20px;
-    margin-bottom: 20px;
+    padding: 48px;
 }
 
 .main {
