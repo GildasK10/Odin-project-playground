@@ -55,7 +55,7 @@ a {
 
 .main {
     display: flex;
-    flex-flow: wrap;
+    flex-flow: column wrap;
     border: solid;
     gap: 20px;
 }
